@@ -17,9 +17,9 @@ st.set_page_config(
     initial_sidebar_state="expanded"
 )
 
-MODEL_PATH = (
-    "/content/drive/MyDrive/SafeSpeak_AI/"
-    "final_model/safespeak_svm_model.pkl"
+MODEL_PATH = os.path.join(
+    os.path.dirname(os.path.abspath(__file__)),
+    "safespeak_svm_model.pkl"
 )
 
 # ==========================================

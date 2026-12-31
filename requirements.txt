@@ -6,3 +6,4 @@ librosa
 soundfile
 joblib
 matplotlib
+numpy<2.0
